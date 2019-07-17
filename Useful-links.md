@@ -55,10 +55,19 @@ Options:
        --oclPlatformID             OpenCL platform id (default=0, range=0-# OCL platforms)
        --oclDeviceID               OpenCL device id (default=0, range=0-# OCL devices)
        --help                      Print usage
-```
 
 Examples:
        testVHACD.exe --input bunny.obj --output bunny_acd.wrl --log log.txt
+```
+
+Examples w/ more parameters:
+```
+Example of command line (lower quality but faster):
+testVHACD.exe input.obj 100000 20 0.0025 4 4 0.05 0.05 0.00125 0 0 64 0.0 output.wrl log.txt
+
+Example of command line (high quality but slow):
+testVHACD.exe input.obj 8000000 20 0.0025 4 4 0.05 0.05 0.00125 0 0 64 0.0 output.wrl log.txt
+```
 
 ### Other related references
 V-rep
