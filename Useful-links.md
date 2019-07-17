@@ -8,9 +8,6 @@ Quotes from [John Ratcliff's blog](http://codesuppository.blogspot.com/2009/11/c
 > 
 > The physics engine will see the collection of convex hulls for collision while the graphics displays the original source triangle mesh for the viewer. Depending on how accurately your compound convex hulls match the source graphics you may, or may not, see some small artifacts. The choice of how detailed to make the approximation is almost always a design decision based on your specific use case.
 
-### V-rep
-http://www.coppeliarobotics.com/helpFiles/en/convexDecomposition.htm
-
 ### v-HACD: Volumetric-Hierarchical Approximate Convex Decomposition 
 
 Code: https://github.com/kmammou/v-hacd
@@ -63,5 +60,9 @@ Options:
 Examples:
        testVHACD.exe --input bunny.obj --output bunny_acd.wrl --log log.txt
 
-### FCL
+### Other related references
+V-rep
+- http://www.coppeliarobotics.com/helpFiles/en/convexDecomposition.htm
+
+FCL
 - https://github.com/flexible-collision-library/fcl/issues/151
